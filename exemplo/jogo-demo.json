@@ -1,0 +1,53 @@
+{
+  "nome": "Rio Abaixo",
+  "jogadores": 4,
+  "formato": "trilha",
+  "casas": 40,
+  "dado": 6,
+  "objetivo": "ser o primeiro barco a chegar à foz (casa 40)",
+  "componentes": [
+    {
+      "item": "tabuleiro dobrável",
+      "quantidade": 1,
+      "material": "papelão rígido",
+      "custoUnitario": 18.5
+    },
+    {
+      "item": "barquinhos de madeira",
+      "quantidade": 4,
+      "material": "pinus pintado",
+      "custoUnitario": 2.4
+    },
+    {
+      "item": "dado d6",
+      "quantidade": 1,
+      "material": "resina",
+      "custoUnitario": 1.2
+    },
+    {
+      "item": "cartas de correnteza",
+      "quantidade": 36,
+      "material": "couché 300g",
+      "custoUnitario": 0.18
+    },
+    {
+      "item": "fichas de peixe",
+      "quantidade": 24,
+      "material": "papelão",
+      "custoUnitario": 0.09
+    },
+    {
+      "item": "caixa com insert",
+      "quantidade": 1,
+      "material": "papelão",
+      "custoUnitario": 7.9
+    }
+  ],
+  "regras": [
+    "Na sua vez, role o d6 e avance o barquinho.",
+    "Casa dourada (múltipla de 7): a ponte empurra você 3 casas rio abaixo.",
+    "Casa de lama (múltipla de 11): volte 2 casas e perca o fôlego.",
+    "Ao cruzar um adversário, roube 1 ficha de peixe dele.",
+    "Quem chegar à foz primeiro vence; peixes desempatam."
+  ]
+}
